@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Compilación
+[Bb]in/
+[Oo]bj/
+
+# Paquetes NuGet (se restauran solos al compilar)
+packages/
+
+# Archivos que genera la aplicación
+Informe.txt
